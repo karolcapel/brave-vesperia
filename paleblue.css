@@ -400,6 +400,7 @@ Threads
   text-overflow: ellipsis;
   transition-timing-function: ease-in-out;
   transition-duration: .25s;
+  text-transform:uppercase;
 }
 
 .pabl-closed a {
