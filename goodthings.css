@@ -1,0 +1,374 @@
+/*********************************
+GOOD THINGS
+Coded by Meadow for OAW only.
+*********************************/
+
+.good-things {
+  position:relative;
+  margin:65px auto 15px;
+  background:rgba(var(--g2),0.5);
+  background:linear-gradient(to bottom right, rgba(var(--g2),.85), rgba(var(--g1),0.4));
+  border:1px solid rgba(var(--white));
+  width:475px;
+  min-height:50px;
+  padding:15px;
+  border-radius:50px 10px 10px 10px;
+  font-family: quicksand;
+  font-size:16px;
+  line-height:24px;
+  font-weight:400;
+  z-index:1;
+
+  --black:72,72,72;
+  --white:243,243,243;
+  --gray:231,231,231;
+  --dgray:184,184,184;
+}
+
+.good-things:before {
+  content:'';
+  background:rgba(var(--g1));
+  background:linear-gradient(to bottom, rgba(var(--g1)), rgba(var(--white),0.75));
+  border:1px solid rgba(var(--g2));
+  display:block;
+  width:55%;
+  height:100px;
+  border-radius:5px;
+  position:absolute;
+  top:-17px;
+  left:4px;
+  transform:rotate(-10deg);
+  z-index:-1;
+}
+
+.gts-pc {
+  position:absolute;
+  top:0px;
+  left:7px;
+  height:50px;
+  width:50px;
+  font-size:50px;
+  color:rgba(var(--gray));
+  transform:rotate(-25deg);
+  text-shadow:-1px 0 rgba(var(--g2)), 0 1px rgba(var(--g2)), 1px 0 rgba(var(--g2)), 0 -1px rgba(var(--g2));
+}
+
+.gts-pc:before {
+  content:'\e95c'; 
+	font-family:'starry'; 
+}
+
+.gts-body {
+  position:relative;
+  background:rgba(var(--white));
+  padding:25px 30px;
+  min-height:75px;
+  width:415px;
+  background-image: linear-gradient(rgba(var(--gray), 0.75) .1em, transparent .1em), linear-gradient(90deg, rgba(var(--gray),0.75) .1em, transparent .1em);
+  background-size: 1.5em 1.5em;
+  margin:25px 0px;
+  display:block;
+}
+
+.gts-body:before {
+  content:'';
+  position:absolute;
+  top:-25px;
+  left:0px;
+  width:435px;
+  height:50px;
+  background:rgba(var(--white));
+  z-index:-1;
+  --r: 20px;
+  aspect-ratio: 1.5;
+  padding: var(--r);
+  mask: 
+    radial-gradient(50% 50%,#0000 66%,#000 67%) round 
+     var(--r) var(--r)/calc(2*var(--r)) calc(2*var(--r)), 
+    conic-gradient(#000 0 0) content-box;
+}
+
+.gts-body:after {
+  content:'';
+  position:absolute;
+  bottom:-25px;
+  left:0px;
+  width:435px;
+  height:50px;
+  background:rgba(var(--white));
+  z-index:-1;
+  --r: 20px;
+  aspect-ratio: 1.5;
+  padding: var(--r);
+  mask: 
+    radial-gradient(50% 50%,#0000 66%,#000 67%) round 
+     var(--r) var(--r)/calc(2*var(--r)) calc(2*var(--r)), 
+    conic-gradient(#000 0 0) content-box;
+}
+
+.gts-body b {
+  font-weight:700;
+  color:rgba(var(--g2));
+  background: -webkit-linear-gradient(rgba(var(--g1)), rgba(var(--g2)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  padding:0px 1px 0px 0px;
+}
+
+.gts-body a {
+  font-weight:500;
+  color:rgba(var(--g2));
+}
+
+.gts-body a:before {
+  content:'\e955';
+  font-family:starry;
+  font-size:13px;
+  margin-right:2px;
+  background: -webkit-linear-gradient(rgba(var(--g1),0.75), rgba(var(--g2)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.gts-body b i {
+  opacity:1;
+}
+
+.gts-body i {
+  opacity:0.5;
+}
+
+.gts-body u {
+  font-weight:500;
+  text-decoration:none;
+  border-bottom:2.5px dotted rgba(var(--g1));
+}
+
+.gts-body hr {
+  border:none;
+  margin:17px auto 17px;
+  display:block;
+  text-align:center;
+  height:25px;
+  line-height:5px;
+}
+
+.gts-body hr:before {
+  content:'﹏﹏﹏﹏﹏﹏';
+  font-size:35px;
+  color:rgba(var(--g1));
+}
+
+.gts-body span.dice-roll {
+  display:inline-block;
+  text-transform:uppercase;
+  font-size:13px;
+  font-weight:500;
+  margin-right:15px;
+}
+
+.gts-body span.dice-roll:before {
+  content:'\e93c';
+  font-family:starry;
+  font-size:25px;
+  display:inline-block;
+  float:left;
+  margin-right:5px;
+  background: -webkit-linear-gradient(rgba(var(--g1),0.75), rgba(var(--g2)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.gts-body span.dice-roll b {
+  display:none;
+}
+
+.gts-btop {
+  position:relative;
+  height:96px;
+  padding-bottom:25px;
+  z-index:1;
+  top:-3px;
+}
+
+.gts-icon {
+  position:relative;
+  display:block;
+  width:100%;
+  height:50px;
+  text-align:center;
+  font-size:50px;
+  line-height:50px;
+  padding-bottom:15px;
+  color:rgba(var(--g2));
+  background: -webkit-linear-gradient(rgba(var(--g1),0.75), rgba(var(--g2)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.gts-icon:before, #sonnet.gts-icon:before {
+  content:var(--unicode);
+  font-family:pandora-box;
+}
+
+#sonnet.gts-icon:before {
+  font-family:starry;
+}
+
+.gts-date {
+  position:relative;
+  display:inline-block;
+  background:rgba(var(--g1));
+  height:30px;
+  line-height:30px;
+  text-align:center;
+  margin:0px auto;
+  border-radius:5px;
+  color:rgba(var(--white));
+  font-weight:300;
+  text-transform:uppercase;
+  font-size:13px;
+  padding:0px 15px;
+  border:1px solid rgba(var(--g2),0.5);
+  text-shadow:-1px 0 rgba(var(--g2)), 0 1px rgba(var(--g2)), 1px 0 rgba(var(--g2)), 0 -1px rgba(var(--g2));
+}
+
+.gts-date strong {
+  font-weight:600;
+}
+
+.gts-date:before {
+  content: '';
+    display: block;
+    width: 25px;
+    position: absolute;
+    left: -35px;
+    bottom: -5px;
+    border-left: 14px solid rgba(var(--g1), 0);
+    border-right: none;
+    border-top: 14px solid rgba(var(--g1), 0.9);
+    border-bottom: 14px solid rgba(var(--g1), 0.9);
+  z-index:-1;
+  border-radius:0px 0px 5px 0px;
+}
+
+.gts-date:after {
+  content: '';
+    display: block;
+    width: 25px;
+    position: absolute;
+    right: -35px;
+    bottom: -5px;
+    border-right: 14px solid rgba(var(--g1), 0);
+    border-left: none;
+    border-top: 14px solid rgba(var(--g1), 0.9);
+    border-bottom: 14px solid rgba(var(--g1), 0.9);
+  z-index:-1;
+  border-radius:0px 0px 0px 5px;
+}
+
+.gts-tag {
+  width:calc (100% - 15px)!important;
+  padding-top:7.5px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:flex-start;
+  gap:10px 30px;
+  padding-left:15px;
+}
+
+.gts-tag a.user-tagged {
+  background:rgba(var(--g1));
+  color:rgba(var(--white))!important;
+  font-size:12px;
+  text-transform:uppercase;
+  font-weight:600;
+  height:20px;
+  line-height:20px;
+  padding:6px 9px 6px 3px;
+  border-radius:0px 5px 5px 0px;
+  border-left:0px;
+  position:relative;
+  display:inline-block;
+  text-shadow:-1px 0 rgba(var(--g2)), 0 1px rgba(var(--g2)), 1px 0 rgba(var(--g2)), 0 -1px rgba(var(--g2));
+}
+
+.gts-tag a.user-tagged:before {
+  content: '';
+    display: block;
+    width: 5px;
+    position: absolute;
+    left: -20px;
+    bottom: 0px;
+    border-left: 16px solid rgba(var(--g1), 0);
+    border-right: none;
+    border-top: 16px solid rgba(var(--g1));
+    border-bottom: 16px solid rgba(var(--g1));
+}
+
+.gts-tag note {
+  width:100%!important;
+  margin-left:-15px;
+  font-size:14px;
+  line-height:20px;
+}
+
+/*******************************
+Meadow's Characters
+********************************/
+
+#donny {
+  --g1:202,171,104;
+  --g2:170,135,60;
+  --unicode:'\e900';
+}
+
+#edison {
+  --g1:152,120,133;
+  --g2:97,86,105;
+  --unicode:'\e904';
+}
+
+#kit {
+  --g1:121,157,125;
+  --g2:93,132,128;
+  --unicode:'\e103';
+}
+
+#leonato {
+  --g1:148,172,184;
+  --g2:123,146,159;
+  --unicode:'\e903';
+}
+
+#lux {
+  --g1:202,135,153;
+  --g2:179,110,107;
+  --unicode:'\e902';
+}
+
+#olga {
+  --g1:188,181,207;
+  --g2:178,160,190;
+  --unicode:'\e009';
+}
+
+#vesper {
+  --g1:205,153,86;
+  --g2:206,141,83;
+  --unicode:'\e00b';
+}
+
+/* SONNY */
+
+#milou {
+  --unicode:'\e900';
+}
+
+#nellie {
+  --unicode:'\e925';
+}
+
+#violet {
+  --unicode:'\a131';
+}
