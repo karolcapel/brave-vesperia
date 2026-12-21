@@ -5,7 +5,7 @@ Coded by Meadow for OAW only.
 
 .good-things {
   position:relative;
-  margin:65px auto 15px;
+  margin:60px auto 25px;
   background:rgba(var(--g2),0.5);
   background:linear-gradient(to bottom right, rgba(var(--g2),.85), rgba(var(--g1),0.4));
   border:1px solid rgba(var(--white));
