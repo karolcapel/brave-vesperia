@@ -230,7 +230,7 @@ Coded by Meadow for OAW only.
   font-size:13px;
   padding:0px 15px;
   border:1px solid rgba(var(--g2),0.5);
-  text-shadow:-1px 0 rgba(var(--g2)), 0 1px rgba(var(--g2)), 1px 0 rgba(var(--g2)), 0 -1px rgba(var(--g2));
+  text-shadow:-1px 0 rgba(var(--g2),0.5), 0 1px rgba(var(--g2),0.5), 1px 0 rgba(var(--g2),0.5), 0 -1px rgba(var(--g2),0.5);
 }
 
 .gts-date strong {
@@ -290,7 +290,7 @@ Coded by Meadow for OAW only.
   border-left:0px;
   position:relative;
   display:inline-block;
-  text-shadow:-1px 0 rgba(var(--g2)), 0 1px rgba(var(--g2)), 1px 0 rgba(var(--g2)), 0 -1px rgba(var(--g2));
+  text-shadow:-1px 0 rgba(var(--g2),0.5), 0 1px rgba(var(--g2),0.5), 1px 0 rgba(var(--g2),0.5), 0 -1px rgba(var(--g2),0.5);
 }
 
 .gts-tag a.user-tagged:before {
